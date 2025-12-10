@@ -88,10 +88,7 @@ If you're having issues getting the above steps to work, see the [Troubleshootin
 
 # Learn More
 
-To learn more about React Native, take a look at the following resources:
+<img width="1280" height="2856" alt="Screenshot_1765376250" src="https://github.com/user-attachments/assets/a62ff27c-9281-48a4-b4f0-115bc76c12d9" />
+<img width="1280" height="2856" alt="Screenshot_1765376259" src="https://github.com/user-attachments/assets/470f8003-5fb7-418f-bfd9-24bae259b886" />
+<img width="1280" height="2856" alt="Screenshot_1765376261" src="https://github.com/user-attachments/assets/acddb54f-3c4d-4603-bdfa-a3093220836f" />
 
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
